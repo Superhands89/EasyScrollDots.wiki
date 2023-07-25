@@ -4,7 +4,7 @@ Roadmap:
 
 1) Remove or modify JS mobile targeting.
 
-2) Remove unnecessary CSS.
+2) Remove unnecessary CSS including all LESS.
 
 3) Update codepen and esd website with latest version.
 
